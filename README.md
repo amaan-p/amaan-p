@@ -1,8 +1,6 @@
-[![Amaan Patel, Full Stack Developer](./header.gif)](https://asyncpixel.dev)
-
-I build things — mostly web apps, occasionally bugs I didn't ask for. Currently exploring AI, and yes, it works on my machine.
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/amaan-patel17)
-[![X](https://img.shields.io/badge/X-@async__pixel-black)](https://x.com/async_pixel)
+<a href="https://asyncpixel.dev"><img src="pipboy.svg" width="100%" alt="Amaan Patel, full stack developer in Mumbai. I build things, mostly web apps, occasionally bugs I didn't ask for. Currently exploring AI, and yes, it works on my machine."></a>
+<p align="center">
+<a href="https://linkedin.com/in/amaan-patel17"><img src="btn-linkedin.svg" width="32%" alt="LinkedIn"></a>
+<a href="https://x.com/async_pixel"><img src="btn-x.svg" width="32%" alt="X, @async_pixel"></a>
+<a href="https://asyncpixel.dev"><img src="btn-site.svg" width="32%" alt="Open my cupboard, asyncpixel.dev"></a>
+</p>
